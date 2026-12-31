@@ -1,0 +1,73 @@
+{
+  "showDialog": true,
+  "activation_enabled": false,
+
+  "appName": "𝟵𝟵𝗣𝗼𝘄𝗲𝗿🤍",
+  "title": "SagarTech99",
+  "by_prefix": "By ",
+  "modder_tag": "@sagartechz",
+  "description": "We've added new features and fixed bugs. Update now for the best experience! now 😊",
+  "version": "⎯꯭̽✰꯭᪳᰼꯭𝐒꯭ⷮ𝐚꯭ⷷ𝐠꯭ͨ𝐚꯭ͪ𝐫꯭᪳𓆪⁹꯭⁹꯭꯭꯬꯭🤍꯭⸼⎯᪵",
+  "versionCode": 5555,
+  "updateUrl": "https://t.me/SagarTech99",
+  "badgeText": "Update Available",
+  "whatsNewTitle": "What's New",
+  "whatsNewItems": "New Latest Version'Bug fixes'Performance improvements",
+  "btnLaterText": "Exit",
+  "btnUpdateText": "UPDATE NOW",
+
+  "btn_cancel_text": "CANCEL",
+  "btn_join_text": "JOIN",
+  "btn_activate_text": "ACTIVATE",
+  "btn_checking_text": "CHECKING",
+  "btn_copy_text": "COPY",
+  "btn_paste_text": "PASTE",
+  "activation_subtitle": "Device Verification",
+  "id_prefix": "ID: ",
+  "key_hint": "Enter License Key...",
+
+  "msg_enter_key": "Please enter your activation key.",
+  "msg_not_registered": "Device ID not registered.",
+  "msg_deactivated": "Device deactivated by admin.",
+  "msg_expired": "Key expired on {date}",
+  "msg_invalid_key": "Invalid Activation Key!",
+  "msg_activation_success": "Activation Successful!",
+  "msg_clipboard_empty": "Clipboard is empty",
+  "msg_copied": "Device ID copied: {id}",
+  "msg_network_error": "Network error! Check internet.",
+  "msg_link_error": "Link not available.",
+  "redirect_msg": "Redirecting to:\n{url}",
+  "btn_open_link_text": "OPEN LINK",
+
+  "admin_url": "https://t.me/sagartechz",
+  "admin_msg_template": "Hello Admin,\nPlease activate my device.\nApp: {app}\nDevice ID: {id}",
+
+  "telegram": "https://t.me/SagarTech99",
+  "telegram_label": "Join Telegram",
+  "whatsapp": "https://whatsapp.com/channel/0029Vb8NqFLF6smzdQF3og1c",
+  "whatsapp_label": "Join Whatsapp",
+  "instagram": "https://www.instagram.com/shayari_09_9?cnvx=aXoycnVlZDkyanls",
+  "instagram_label": "Join Instagram",
+  "youtube": "https://youtube.com/@sagartech99-i3n?si=RQqLLfo0TWta71oL",
+  "youtube_label": "Join Youtube",
+  "smartlink": "https://araplhn.org/4/bdccf6d7ed87cac6248244ae93fca40b",
+
+  "devices": [
+    {
+      "device_id": "7c1962f65ce8ae00",
+      "key": "PREM-7K9A-M4Q2-X8Z1",
+      "active": true,
+      "expirydate": "2027-12-31",
+      "redirect": false,
+      "redirect_link": ""
+    },
+{
+      "device_id": "955045964d9c70c7",
+      "key": "PREM",
+      "active": true,
+      "expirydate": "2028-12-31",
+      "redirect": false,
+      "redirect_link": ""
+    }
+  ]
+}
