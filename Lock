@@ -1,6 +1,6 @@
 {
-  "showDialog": false,
-  "activation_enabled": true,
+  "showDialog": true,
+  "activation_enabled": false,
 
   "appName": "𝟵𝟵𝗣𝗼𝘄𝗲𝗿🤍",
   "title": "SagarTech99",
